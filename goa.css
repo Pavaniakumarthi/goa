@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.img1 {
+    margin: 20px;
+    padding: 20px;
+    width: 60vw;
+}
+
+.videos {
+    margin: 10px;
+    padding: 10px;
+}
+img{
+    height: 400px;
+    width: 1000px;
+}
+.more-pic{
+    margin-bottom: 10px;
+    padding: 20px;
+    width: 1000px;
+    height: 300px;
+    margin-bottom:100px ;
+    margin-left: 150px;
+}
+.embed-responsive{
+    margin: 20px;
+    padding: 20px;
+}
